@@ -1,58 +1,20 @@
-172.64.32.5#sg 【新加坡】 SG
-172.64.32.6#sg 【新加坡】 SG
-162.159.0.3#sg 【新加坡】 SG
-108.162.192.7#sg 【新加坡】 SG
-162.159.0.1#sg 【新加坡】 SG
-162.159.0.2#sg 【新加坡】 SG
-172.64.32.3#sg 【新加坡】 SG
-172.64.32.9#sg 【新加坡】 SG
-108.162.192.5#sg 【新加坡】 SG
-162.159.0.4#sg 【新加坡】 SG
-om错误 172.64.32.6: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.6?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d3f0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.6#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.3: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.3?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d420>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.3#sg 【新加坡】 SG
-ip-api.com错误 108.162.192.7: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.7?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58e0b0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-108.162.192.7#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.1: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.1?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58f0a0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.1#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.2: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.2?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d0f0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.2#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.3: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.3?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58cf40>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.3#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.9: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.9?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d4e0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.9#sg 【新加坡】 SG
-ip-api.com错误 108.162.192.5: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.5?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58c520>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-108.162.192.5#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.4: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.4?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d6cf910>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.4#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.5: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.5?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58cc70>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.5#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.4: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.4?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d420>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.4#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.7: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.7?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d4ffc40>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.7#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.2: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.2?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d9f0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.2#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.7: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.7?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58ed10>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.7#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.8: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.8?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58e9b0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
 162.159.0.8#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.1: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.1?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58d570>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-172.64.32.1#sg 【新加坡】 SG
-ip-api.com错误 162.159.0.9: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.9?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d4ffca0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-162.159.0.9#sg 【新加坡】 SG
-ip-api.com错误 108.162.192.2: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.2?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58cdc0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
+108.162.192.4#sg 【新加坡】 SG
+162.159.0.5#sg 【新加坡】 SG
+172.64.32.2#sg 【新加坡】 SG
+162.159.0.4#sg 【新加坡】 SG
+108.162.192.3#sg 【新加坡】 SG
+162.159.0.2#sg 【新加坡】 SG
+172.64.32.7#sg 【新加坡】 SG
+172.64.32.4#sg 【新加坡】 SG
 108.162.192.2#sg 【新加坡】 SG
-ip-api.com错误 108.162.192.6: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.6?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58f280>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
+108.162.192.7#sg 【新加坡】 SG
+172.64.32.6#sg 【新加坡】 SG
+108.162.192.1#sg 【新加坡】 SG
+172.64.32.8#sg 【新加坡】 SG
+172.64.32.5#sg 【新加坡】 SG
+108.162.192.5#sg 【新加坡】 SG
+172.64.32.9#sg 【新加坡】 SG
 108.162.192.6#sg 【新加坡】 SG
-ip-api.com错误 172.64.32.5: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.5?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d4ffc10>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 172.64.32.6: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.6?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58e710>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 162.159.0.3: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.3?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d5c4160>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 108.162.192.7: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.7?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58ec80>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 162.159.0.1: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.1?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58f2e0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 162.159.0.2: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.2?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58da20>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 172.64.32.3: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.3?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d4ffd30>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 172.64.32.9: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/172.64.32.9?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d5c51b0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 108.162.192.5: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/108.162.192.5?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d58c040>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
-ip-api.com错误 162.159.0.4: HTTPConnectionPool(host='ip-api.com', port=80): Max retries exceeded with url: /json/162.159.0.4?fields=countryCode (Caused by ConnectTimeoutError(<HTTPConnection(host='ip-api.com', port=80) at 0x7fe44d5c4bb0>, 'Connection to ip-api.com timed out. (connect timeout=15)'))
+162.159.0.7#sg 【新加坡】 SG
+108.162.192.8#sg 【新加坡】 SG
